@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">GM Course</string>
+    <string name="brand_tagline">सीखो आगे बढ़ो!</string>
+    <string name="course_subtitle">Creator Sikho • YouTube मास्टरक्लास</string>
+    <string name="nav_home">होम</string>
+    <string name="nav_courses">कोर्स</string>
+    <string name="nav_dashboard">डैशबोर्ड</string>
+    <string name="nav_support">सहायता</string>
+    <string name="cta_join_course">कोर्स जॉइन करें — ₹99</string>
+    <string name="cta_join_now">अभी जुड़ें — ₹99</string>
+    <string name="cta_continue_learning">पढ़ाई जारी रखें</string>
+    <string name="cta_whatsapp_support">WhatsApp पर बात करें</string>
+    <string name="support_phone_display">+91 98765 43210</string>
+    <string name="support_phone_raw">919876543210</string>
+    <string name="support_email">support@gmcourse.in</string>
+    <string name="support_hours">सोमवार से शनिवार • सुबह 9:00 – रात 8:00 बजे</string>
+    <string name="price_first_month">₹99</string>
+    <string name="price_renewal">₹199/माह</string>
+    <string name="msg_copied">कॉपी हो गया!</string>
+    <string name="msg_no_whatsapp">इस फोन में WhatsApp या ब्राउज़र नहीं मिला।</string>
+    <string name="msg_no_email">इस फोन में ईमेल ऐप उपलब्ध नहीं है।</string>
+    <string name="msg_tts_unavailable">इस डिवाइस पर हिंदी ऑडियो वॉइस उपलब्ध नहीं है। आप नीचे नोट्स पढ़ सकते हैं।</string>
+    <string name="cd_brand_logo">GM Course लोगो</string>
+    <string name="cd_hero_banner">YouTube कंटेंट क्रिएटर मोबाइल स्टूडियो</string>
+    <string name="cd_back">पीछे जाएं</string>
+    <string name="cd_play">चलाएं</string>
+    <string name="cd_pause">रोकें</string>
+    <string name="cd_completed">लेसन पूर्ण</string>
+    <string name="cd_locked">सदस्यता आवश्यक</string>
+    <string name="cd_edit_profile">प्रोफ़ाइल बदलें</string>
+    <string name="cd_copy">कॉपी करें</string>
+</resources>

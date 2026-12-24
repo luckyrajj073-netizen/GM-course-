@@ -1,0 +1,6 @@
+{
+  "name": "GM Course",
+  "description": "मोबाइल पर आसान हिंदी में YouTube कंटेंट क्रिएटर बनना सीखें — सिर्फ ₹99 में पहला महीना।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
